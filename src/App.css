@@ -1,0 +1,135 @@
+.App {
+  padding: 18px;
+  background-color: rgb(248, 248, 239);
+  height: 530px;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+h1 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  margin-top: 100px;
+  text-align: center;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  overflow-x: auto;
+}
+
+.column {
+  width: 300px;
+  background-color: #bbf9f9;
+  border-radius: 8px;
+  padding: 12px;
+  width: 250px;
+  flex-shrink: 0;
+  box-shadow:none;
+}
+
+.column h2 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.add-form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.add-form input {
+  flex: 1;
+  padding: 10px 6px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+}
+
+.add-form input:focus {
+  outline: none;
+  border: 1px solid #bbb;    
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.08); 
+}
+
+
+.add-form button {
+  padding: 6px 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #f73d05;
+  color: white;
+  cursor: pointer;
+  
+}
+
+.add-form button:hover {
+  background-color: #3c97d3;
+}
+
+.card-list {
+  min-height: 50px;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.card.dragging {
+  background: #e2f0ff;
+  transform: rotate(0.2deg);
+}
+
+.card-content {
+  flex: 1;
+  font-size: 14px;
+  word-break: break-word;
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+}
+
+.edit-btn {
+  font-size: 16px;
+  color: #4cafef;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.edit-btn:hover {
+  color: #3c97d3;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #6e82f4;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.delete-btn:hover {
+  color: #b52b27;
+}
+
+.dropping {
+  background-color: #eaf6ff;
+}
